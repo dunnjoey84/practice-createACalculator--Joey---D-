@@ -1,0 +1,49 @@
+// 1. Absolute Value calculation
+function absoluteValue(num) {
+    return Math.abs(num);
+}
+console.log(absoluteValue(-45.67));
+
+// 2. Power Calculation
+function power(base, exponent) {
+    return Math.pow(base, exponent);
+}
+
+console.log(power(5, 3));
+
+// 3. Square Root finder
+function squareRoot(num) {
+    return Math.sqrt(num); 
+}
+
+console.log(squareRoot(144));
+
+// 4. Max finder
+function findMax(numbers) {
+    return Math.max(...numbers);
+}
+
+let nums = [3, 78, -12, 0.5, 27];
+console.log(findMax(nums));
+
+// 5. Min finder
+function findMin(numbers) {
+    return Math.min(...numbers);
+}
+
+console.log(findMin(nums));
+
+
+// 6. Random number generator
+function randomNumber(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+console.log(randomNumber(1, 50));
+
+// 7. Custom Rounding
+function roundNumber(num, decimals) {
+    return Number(num.toFixed(decimals));
+}
+
+console.log(roundNumber(23.67891, 2));
